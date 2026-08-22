@@ -13,8 +13,16 @@
       "type": "image/png"
     }
   ],
-  "start_url": "/",
-  "display": "standalone",
+  "start_url": "https://kaamhub.in",
+  "display": "fullscreen",
   "theme_color": "#0D47A1",
-  "background_color": "#FFFFFF"
+  "background_color": "#FFFFFF",
+  "description": "Kaamhub a local service provider",
+  "dir": "auto",
+  "scope": "KaamHub - Home Services",
+  "lang": "en",
+  "orientation": "any",
+  "categories": [
+    "books &amp; reference"
+  ]
 }
